@@ -1,0 +1,142 @@
+@media screen and (min-width: 1320px) {
+    .arrow,
+    .arrowup {
+        display: grid;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .experience-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects-container .project-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        max-width: calc(50% - 0.75rem);
+        justify-self: center;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    #desktop-nav {
+        display: none;
+    }
+
+    #hamburguer-nav {
+        display: flex;
+    }
+
+    #profile {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: center;
+        gap: 2.5rem;
+        padding-top: 2rem;
+        min-height: auto;
+    }
+
+    .section__text,
+    #profile .section__text__p1 {
+        text-align: center;
+    }
+
+    .btn-container,
+    #socials-container {
+        justify-content: center;
+    }
+
+    .about-me-container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 520px;
+    }
+
+    .about-me-image {
+        width: min(340px, 82%);
+        margin: 0 auto 1rem;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    .projects-container {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .projects-container .project-card:last-child:nth-child(odd) {
+        max-width: none;
+    }
+
+    .article-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skill-card {
+        padding: 1.4rem 1.2rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    :root {
+        --header-h: 68px;
+    }
+
+    body {
+        font-size: 1rem;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .section-head {
+        margin-bottom: 2rem;
+    }
+
+    .btn {
+        padding: 0.8rem 1.4rem;
+    }
+
+    #about .info-card {
+        padding: 1.2rem;
+        gap: 1rem;
+    }
+
+    .icon-experience,
+    .icon-education {
+        width: 46px;
+        height: 46px;
+    }
+
+    .icon-experience::after,
+    .icon-education::after {
+        inset: 11px;
+    }
+
+    .about-me-text p {
+        font-size: 1.02rem;
+        text-align: left;
+    }
+
+    .contact-info-container {
+        width: 100%;
+        padding-right: 1.2rem;
+    }
+
+    .contact-info-container p {
+        font-size: 1rem;
+    }
+
+    .popup-content {
+        padding: 1.8rem 1.4rem 2rem;
+    }
+
+    footer .nav-links {
+        flex-wrap: wrap;
+        gap: 0.4rem 1.6rem;
+    }
+}

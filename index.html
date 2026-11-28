@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cristiano Portfolio</title>
+    <meta name="description" content="Portfolio of Cristiano Martinho, junior developer and aspiring cybersecurity expert.">
+    <meta name="theme-color" content="#0b0d17">
+    <link rel="preload" href="./assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 6.5l6 6 6-6M6 12.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 17.5l6-6 6 6M6 11.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 1.8l2.4 1.7 2.9-.1 1 2.8 2.4 1.7-.9 2.8.9 2.8-2.4 1.7-1 2.8-2.9-.1-2.4 1.7-2.4-1.7-2.9.1-1-2.8-2.4-1.7.9-2.8-.9-2.8 2.4-1.7 1-2.8 2.9.1z" fill="currentColor" opacity=".16"/><path d="M8 12.4l2.8 2.8L16.2 9.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </svg>
+
+    <div class="progress" aria-hidden="true"></div>
+    <div class="ambient" aria-hidden="true"><span></span><span></span></div>
+
+    <header class="site-header">
+        <nav id="desktop-nav" aria-label="Main">
+            <a class="logo" href="#profile">Cristiano Martinho</a>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <nav id="hamburguer-nav" aria-label="Main">
+            <a class="logo" href="#profile">Cristiano Martinho</a>
+            <div class="hamburguer-menu">
+                <button type="button" class="hamburguer-icon" aria-label="Open menu" aria-expanded="false" aria-controls="menu-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="menu-links" id="menu-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <section id="profile">
+        <div class="section__pic-container">
+            <div class="pic-ring">
+                <img src="./assets/pfp-hero.webp" alt="Cristiano Martinho Profile Picture" width="600" height="600" fetchpriority="high">
+            </div>
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello, I'm</p>
+            <h1 class="Title"><span class="line"><span>Cristiano</span></span> <span class="line"><span>Martinho</span></span></h1>
+            <p class="section__text__p2">Junior Developer<span class="caret" aria-hidden="true"></span></p>
+            <div class="btn-container">
+                <a class="btn btn-color-2" href="./assets/CvCristianoInglesFinal.pdf" target="_blank" rel="noopener">Download CV</a>
+                <a class="btn btn-color-1" href="#contact">Contact Info</a>
+            </div>
+            <div id="socials-container">
+                <a class="social" href="https://www.linkedin.com/in/cristiano-paulitos-9a728731a/" aria-label="LinkedIn"><img src="./assets/icon-linkedin.png" alt="" class="icon" width="256" height="256"></a>
+                <a class="social" href="https://github.com/CrisMrt" aria-label="GitHub"><img src="./assets/icon-github.png" alt="" class="icon" width="256" height="256"></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-head">
+            <p class="section__text__p1" data-reveal>Get To Know More</p>
+            <h2 class="title-about" data-reveal>About Me</h2>
+        </div>
+        <div class="about-me-container">
+            <div class="about-me-image" data-reveal>
+                <img src="./assets/about-web.jpg" alt="Profile Picture" width="900" height="873" loading="lazy" decoding="async">
+            </div>
+            <div class="about-me-info">
+                <div class="info-card spot" data-reveal>
+                    <i class="icon-experience" aria-hidden="true"></i>
+                    <div>
+                        <h3>Experience</h3>
+                        <p>6 Months</p>
+                        <p>Backend Development Internship</p>
+                    </div>
+                </div>
+                <div class="info-card spot" data-reveal>
+                    <i class="icon-education" aria-hidden="true"></i>
+                    <div>
+                        <h3>Education</h3>
+                        <p>High School Graduate with a Passion for Technology</p>
+                        <p>Future Computer Science and Cybersecurity Major</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about-me-text" data-reveal>
+            <p>
+                Hi, I'm Cristiano Martinho, an 18 year old passionate self-taught programmer and aspiring cybersecurity expert.
+                I recently completed high school and am preparing to start university in September 2025, where I'll focus
+                on cybersecurity while building hands-on experience in programming and IT security. <br>
+                My curiosity for technology drives me to continually learn and grow.
+            </p>
+        </div>
+        <a class="arrow" href="#experience" aria-label="Go to Experience"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+    </section>
+
+    <section id="experience">
+        <a class="arrowup" href="#about" aria-label="Back to About"><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+        <div class="section-head">
+            <p class="section__text__p1" data-reveal>Explore My</p>
+            <h2 class="title-about" data-reveal>Experience</h2>
+        </div>
+        <div class="experience-container">
+            <div class="info-card skill-card spot" data-reveal>
+                <h3>Frontend Development</h3>
+                <div class="article-container">
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="HTML">HTML</button></h3>
+                            <p class="level">Intermediate</p>
+                            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="CSS">CSS</button></h3>
+                            <p class="level">Intermediate</p>
+                            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="JavaScript">JavaScript</button></h3>
+                            <p class="level">Basic</p>
+                            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="info-card skill-card spot" data-reveal>
+                <h3>Backend Development</h3>
+                <div class="article-container">
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="PHP">PHP</button></h3>
+                            <p class="level">Intermediate</p>
+                            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="Python">Python</button></h3>
+                            <p class="level">Intermediate</p>
+                            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="Kotlin">Kotlin</button></h3>
+                            <p class="level">Basic</p>
+                            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="SQL/MySQL">SQL</button></h3>
+                            <p class="level">Intermediate</p>
+                            <span class="pips" data-level="2" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="C#">C#</button></h3>
+                            <p class="level">Basic</p>
+                            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                    <article>
+                        <svg class="check" aria-hidden="true"><use href="#i-check"/></svg>
+                        <div>
+                            <h3 class="skill-name"><button type="button" class="skill-btn" data-skill="Git">Git</button></h3>
+                            <p class="level">Basic</p>
+                            <span class="pips" data-level="1" aria-hidden="true"><i></i><i></i><i></i></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+        <a class="arrow" href="#projects" aria-label="Go to Projects"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+    </section>
+
+    <section id="projects">
+        <a class="arrowup" href="#experience" aria-label="Back to Experience"><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+        <div class="section-head">
+            <p class="section__text__p1" data-reveal>Browse My Recent</p>
+            <h2 class="title-about" data-reveal>Projects</h2>
+        </div>
+        <div class="projects-container">
+            <div class="project-card spot" data-reveal>
+                <div class="project-media"><img src="./assets/raspberrypi-web.jpg" alt="RaspiPy-Project" width="1000" height="785" loading="lazy" decoding="async"></div>
+                <h3>RaspiPy-Project</h3>
+                <p>An innovative robotics system powered by Raspberry Pi. It offers real-time robot control, live video streaming, object recognition, and voice interaction.</p>
+                <div class="project-links">
+                    <a href="https://github.com/CrisMrt/RaspiPy-Project" class="github-btn" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://1drv.ms/b/c/845102b8cd473ed7/Edc-R824AlEggIRxAAAAAAABNUMFnc262U4nqL9Oa8eJdA?e=Dn2pMy" class="github-btn" target="_blank" rel="noopener">Project Report</a>
+                </div>
+            </div>
+            <div class="project-card spot" data-reveal>
+                <div class="project-media"><img src="./assets/shopping-web.jpg" alt="Product-Selling-Website" width="1000" height="816" loading="lazy" decoding="async"></div>
+                <h3>Product-Selling-Website</h3>
+                <p>An e-commerce platform for browsing, managing, and purchasing products. Features a product grid, shopping cart, secure login, and an admin panel.</p>
+                <div class="project-links">
+                    <a href="https://github.com/CrisMrt/Product-Selling-Website" class="github-btn" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+            <div class="project-card spot" data-reveal>
+                <div class="project-media"><img src="./assets/weather-web.jpg" alt="Weather-Dashboard-Project" width="898" height="698" loading="lazy" decoding="async"></div>
+                <h3>Weather-Dashboard-Project</h3>
+                <p>A dynamic web application that retrieves and displays real-time weather data for multiple cities using APIs. Includes hourly and daily forecasts.</p>
+                <div class="project-links">
+                    <a href="https://github.com/CrisMrt/Weather-Dashboard-Project" class="github-btn" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <a class="arrow" href="#contact" aria-label="Go to Contact"><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+    </section>
+
+    <section id="contact">
+        <a class="arrowup" href="#projects" aria-label="Back to Projects"><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+        <div class="section-head">
+            <p class="section__text__p1" data-reveal>Get in Touch</p>
+            <h2 class="title" data-reveal>Contact Me</h2>
+        </div>
+        <div class="contact-info-upper-container" data-reveal>
+            <a class="contact-info-container" href="mailto:cris.paulitos@hotmail.com">
+                <span class="contact-icon"><img src="./assets/icon-email.png" alt="Email Icon" width="256" height="256"></span>
+                <p>cris.paulitos@hotmail.com</p>
+            </a>
+            <a class="contact-info-container" href="https://www.linkedin.com/in/cristiano-paulitos-9a728731a/">
+                <span class="contact-icon"><img src="./assets/icon-linkedin.png" alt="LinkedIn Icon" width="256" height="256"></span>
+                <p>LinkedIn</p>
+            </a>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Footer">
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Copyright ©  2025 Cristiano Martinho. All Rights Reserved.</p>
+    </footer>
+
+    <div id="experience-popup" class="experience-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" aria-hidden="true">
+        <div class="popup-content">
+            <button type="button" class="close-btn" aria-label="Close">&times;</button>
+            <h2 id="popup-title"></h2>
+            <div id="skill-detail"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
